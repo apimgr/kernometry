@@ -62,3 +62,8 @@ This file defines technical contracts for the product features that AI.md does n
 - The route inventory in IDEA.md is the product-facing route list. These contracts use AI.md route naming, auth, JSON envelope, request-ID, rate-limit, and RFC 7807 error requirements.
 - All system IDs are opaque, non-sequential identifiers. Ownership checks are performed for every list, detail, update, and deletion operation.
 - Validation failures, insufficient scope, missing systems, and deleted-device submissions follow AI.md status and error-body conventions. Do not expose whether another owner's system or a tombstone exists to an unauthorized caller.
+
+## App reset
+
+app_reset: true
+set_by: specification
